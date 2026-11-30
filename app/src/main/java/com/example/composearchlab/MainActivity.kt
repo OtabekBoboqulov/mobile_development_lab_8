@@ -26,6 +26,7 @@ import androidx.compose.ui.unit.dp
 import com.example.composearchlab.camera.CameraScreen
 import com.example.composearchlab.location.LocationScreen
 import com.example.composearchlab.network.NetworkStatusCard
+import com.example.composearchlab.notifications.NotificationScreen
 import com.example.composearchlab.overlay.OverlayScreen
 import com.example.composearchlab.ui.theme.PermissionsLabTheme
 
@@ -34,6 +35,7 @@ enum class Screen(val title: String) {
     CAMERA("Camera: runtime permission"),
     OVERLAY("Overlay: special permission"),
     LOCATION("Location: one-time permission"),
+    NOTIFICATIONS("Notifications: API 33+"),
 }
 
 class MainActivity : ComponentActivity() {
@@ -52,6 +54,7 @@ class MainActivity : ComponentActivity() {
                         Screen.CAMERA -> CameraScreen(modifier)
                         Screen.OVERLAY -> OverlayScreen(modifier)
                         Screen.LOCATION -> LocationScreen(modifier)
+                        Screen.NOTIFICATIONS -> NotificationScreen(modifier)
                     }
                 }
             }
