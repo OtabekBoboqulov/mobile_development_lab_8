@@ -24,6 +24,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.composearchlab.camera.CameraScreen
+import com.example.composearchlab.location.LocationScreen
 import com.example.composearchlab.network.NetworkStatusCard
 import com.example.composearchlab.overlay.OverlayScreen
 import com.example.composearchlab.ui.theme.PermissionsLabTheme
@@ -32,6 +33,7 @@ enum class Screen(val title: String) {
     HOME("Home"),
     CAMERA("Camera: runtime permission"),
     OVERLAY("Overlay: special permission"),
+    LOCATION("Location: one-time permission"),
 }
 
 class MainActivity : ComponentActivity() {
@@ -49,6 +51,7 @@ class MainActivity : ComponentActivity() {
                         Screen.HOME -> HomeScreen(onOpen = { screen = it }, modifier = modifier)
                         Screen.CAMERA -> CameraScreen(modifier)
                         Screen.OVERLAY -> OverlayScreen(modifier)
+                        Screen.LOCATION -> LocationScreen(modifier)
                     }
                 }
             }
