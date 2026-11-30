@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ComposeArchLab"
+rootProject.name = "PermissionsLab"
 include(":app")
