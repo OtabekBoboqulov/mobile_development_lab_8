@@ -1,0 +1,5 @@
+start   : granted=false rationale=false dialogShows=true
+step 1  : dialog shown, DENY -> granted=false rationale=true dialogShows=true
+step 2  : dialog shown, DENY -> granted=false rationale=false dialogShows=false
+step 3  : no dialog, denied immediately -> granted=false rationale=false dialogShows=false
+step 4  : no dialog, denied immediately -> granted=false rationale=false dialogShows=false
