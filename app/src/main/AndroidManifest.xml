@@ -6,6 +6,11 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
+    <!-- Runtime permission: declared here, requested from the user in CameraScreen. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Camera is optional, so the app is not hidden on devices without one. -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
