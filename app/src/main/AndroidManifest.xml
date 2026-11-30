@@ -11,6 +11,9 @@
     <!-- Camera is optional, so the app is not hidden on devices without one. -->
     <uses-feature android:name="android.hardware.camera" android:required="false" />
 
+    <!-- Special permission: the user enables it on the "Display over other apps" Settings screen. -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
